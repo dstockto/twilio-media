@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"twilio_attachments/cmd"
+	"twilio-media/cmd"
 )
 
 func main() {

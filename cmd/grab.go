@@ -6,9 +6,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"twilio_attachments/internal/config"
-	"twilio_attachments/internal/download"
-	"twilio_attachments/internal/twilio"
+	"twilio-media/internal/config"
+	"twilio-media/internal/download"
+	"twilio-media/internal/twilio"
 )
 
 func init() {
