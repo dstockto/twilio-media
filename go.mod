@@ -1,4 +1,4 @@
-module twilio_attachments
+module twilio-media
 
 go 1.25
 
